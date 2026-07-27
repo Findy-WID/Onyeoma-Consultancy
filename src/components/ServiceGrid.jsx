@@ -1,36 +1,52 @@
-import { CheckCircle2 } from "lucide-react";
 import { COLORS, Reveal } from "./shared.jsx";
 
+function slugify(title) {
+  return title
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+}
+
 function ServiceMiniCard({ title, delay = 0 }) {
+  const slug = slugify(title);
   return (
     <Reveal delay={delay}>
       <div
         style={{
           display: "flex",
-          alignItems: "center",
-          gap: 10,
+          flexDirection: "column",
+          gap: 12,
           background: COLORS.white,
           borderRadius: 14,
-          padding: "16px 16px",
+          padding: 16,
           border: `1px solid ${COLORS.mintSoft}`,
-          minHeight: 140,
           height: "100%",
         }}
         className="onyx-card-hover onyx-service-card"
       >
+        {/* Logo-mark tile — portrait, plain white background, image kept
+            small and centered like a certification/regulatory body mark.
+            TODO: replace with the real logo/mark for this service, e.g.
+            src="/services/placeholder-tax-consulting.jpg" */}
         <div
           style={{
-            width: 30,
-            height: 30,
-            minWidth: 30,
-            borderRadius: 9,
-            background: COLORS.navy,
+            width: "100%",
+            aspectRatio: "3 / 4",
+            borderRadius: 10,
+            background: COLORS.white,
+            border: `1px solid ${COLORS.mintSoft}`,
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
+            overflow: "hidden",
           }}
         >
-          <CheckCircle2 size={15} color={COLORS.mint} />
+          <img
+            src={`/services/placeholder-${slug}.jpg`}
+            alt={`${title} — placeholder logo mark, replace before launch`}
+            style={{ maxWidth: "60%", maxHeight: "60%", objectFit: "contain", display: "block" }}
+          />
         </div>
         <span
           style={{

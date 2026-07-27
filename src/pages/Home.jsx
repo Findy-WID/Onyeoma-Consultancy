@@ -191,7 +191,7 @@ function Hero() {
               >
                 We help Nigerian businesses and individuals stay compliant,
                 obtain statutory certificates, process registrations, and
-                navigate tax regulations — with clarity and complete peace
+                navigate tax regulations - with clarity and complete peace
                 of mind.
               </p>
             </Reveal>
@@ -483,11 +483,11 @@ function Hero() {
 
 /* ── Why Choose Onyeoma ── */
 const WHY = [
-  { icon: ShieldCheck, title: "Trusted Tax Experts", desc: "Deep, current knowledge of Nigerian tax and statutory law — applied correctly, every time." },
+  { icon: ShieldCheck, title: "Trusted Tax Experts", desc: "Deep, current knowledge of Nigerian tax and statutory law - applied correctly, every time." },
   { icon: Zap, title: "Fast Processing", desc: "Streamlined filing and submission so you're not waiting longer than necessary." },
-  { icon: ScrollText, title: "Regulatory Compliance", desc: "Full alignment with CAC, FIRS, and other statutory bodies — handled end to end." },
+  { icon: ScrollText, title: "Regulatory Compliance", desc: "Full alignment with CAC, FIRS, and other statutory bodies - handled end to end." },
   { icon: UserCheck, title: "Professional Guidance", desc: "Clear, jargon-free advice so you always understand exactly where you stand." },
-  { icon: HeartHandshake, title: "Personalized Support", desc: "A dedicated consultant who knows your file — not a ticket number in a queue." },
+  { icon: HeartHandshake, title: "Personalized Support", desc: "A dedicated consultant who knows your file - not a ticket number in a queue." },
   { icon: Wallet, title: "Affordable Solutions", desc: "Transparent, fair pricing with no hidden fees or last-minute surprises." },
 ];
 

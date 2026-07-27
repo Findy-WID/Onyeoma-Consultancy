@@ -42,7 +42,7 @@ export default function About() {
               >
                 {/* TODO: replace with the owner's real profile photo, e.g. src="/placeholder-profile.jpg" */}
                 <img
-                  src="/placeholder-profile.jpg"
+                  src="/images/onyeoma-portrait.jpg"
                   alt="Onyeoma's image placeholder"
                   style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                 />
