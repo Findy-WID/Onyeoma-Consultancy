@@ -502,7 +502,7 @@ function WhyChoose() {
               The standard our name demands.
             </h2>
             <p style={{ ...PStyle, marginTop: 14 }}>
-              "Onyeoma" means a good person — dependable, honest, and
+              "Onyeoma" means a good person - dependable, honest, and
               genuinely on your side. It's not a tagline. It's how every
               engagement is run.
             </p>
@@ -569,10 +569,10 @@ function WhyChoose() {
 
 /* ── Stats ── */
 const STATS = [
-  { value: "500+", label: "Businesses Assisted" },
-  { value: "2,000+", label: "Certificates Processed" },
-  { value: "98%", label: "Client Satisfaction" },
-  { value: "10+", label: "Years Combined Experience" },
+  { value: "5+", label: "years of experience"},
+  { value: "5,000+", label: "verifiable certificates processed " },
+  { value: "100+", label: "Businesses assisted " },
+  { value: "98%", label: "client satisfaction" },
 ];
 
 function Stats() {
@@ -628,18 +628,6 @@ function Stats() {
           </Reveal>
         ))}
       </div>
-      <p
-        style={{
-          textAlign: "center",
-          fontFamily: "'Inter', sans-serif",
-          fontSize: 11.5,
-          color: "rgba(255,255,255,0.35)",
-          marginTop: 36,
-          marginBottom: 0,
-        }}
-      >
-        Figures shown are placeholders — replace with verified company data before launch.
-      </p>
     </section>
   );
 }

@@ -43,7 +43,7 @@ function ServiceMiniCard({ title, delay = 0 }) {
           }}
         >
           <img
-            src={`/services/placeholder-${slug}.jpg`}
+            src={`/services/${slug}.jpg`}
             alt={`${title} — placeholder logo mark, replace before launch`}
             style={{ maxWidth: "60%", maxHeight: "60%", objectFit: "contain", display: "block" }}
           />

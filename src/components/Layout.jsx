@@ -113,12 +113,15 @@ function Nav() {
           justifyContent: "space-between",
         }}
       >
-        <Link to="/" style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}>
+        <Link to="/" style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none", flex: 1 }}>
           <LogoMark size={38} />
           <Wordmark size={18} />
         </Link>
 
-        <nav style={{ display: "none", gap: 36, alignItems: "center" }} className="onyx-desktop-nav">
+        <nav
+          style={{ display: "none", gap: 36, alignItems: "center", justifyContent: "center", flex: 1 }}
+          className="onyx-desktop-nav"
+        >
           {links.map((l) => (
             <NavItem
               key={l.label}
@@ -136,20 +139,7 @@ function Nav() {
           ))}
         </nav>
 
-        <div style={{ display: "none", alignItems: "center", gap: 14 }} className="onyx-desktop-cta">
-          <a
-            href="#"
-            style={{
-              fontFamily: "'Inter', sans-serif",
-              fontWeight: 600,
-              fontSize: 14,
-              color: COLORS.navy,
-              textDecoration: "none",
-              padding: "10px 18px",
-            }}
-          >
-            Get Started
-          </a>
+        <div style={{ display: "none", alignItems: "center", justifyContent: "flex-end", gap: 14, flex: 1 }} className="onyx-desktop-cta">
           <a
             href="#consult"
             style={{

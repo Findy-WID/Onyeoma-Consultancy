@@ -15,7 +15,11 @@ export default function About() {
         <Reveal delay={0.05}>
           <div style={{ marginTop: 32, marginBottom: 48, maxWidth: 620 }}>
             <Eyebrow>About</Eyebrow>
-            <h2 style={H2Style}>The person behind Onyeoma Consulting Services.</h2>
+            <h2 style={H2Style}>
+              The person behind
+              <br />
+              <i>Onyeoma Consulting Services</i>.
+            </h2>
           </div>
         </Reveal>
 
@@ -47,41 +51,36 @@ export default function About() {
                   style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                 />
               </div>
+
+              <div style={{ marginTop: 18 }}>
+                <p
+                  style={{
+                    fontFamily: "'Space Grotesk', sans-serif",
+                    fontWeight: 700,
+                    fontSize: 20,
+                    color: COLORS.navy,
+                    margin: 0,
+                  }}
+                >
+                  Onyeoma Chinedu
+                </p>
+                <p
+                  style={{
+                    fontFamily: "'Inter', sans-serif",
+                    fontWeight: 500,
+                    fontSize: 14,
+                    color: COLORS.slate,
+                    margin: "2px 0 0",
+                  }}
+                >
+                  Founder & Lead Consultant
+                </p>
+              </div>
             </div>
           </Reveal>
 
           <Reveal delay={0.16}>
             <div>
-              <div
-                style={{
-                  display: "inline-block",
-                  fontFamily: "'Inter', sans-serif",
-                  fontSize: 11.5,
-                  fontWeight: 700,
-                  letterSpacing: "0.08em",
-                  color: COLORS.gold,
-                  background: "rgba(194,161,77,0.12)",
-                  border: `1px solid ${COLORS.gold}55`,
-                  borderRadius: 999,
-                  padding: "5px 12px",
-                  marginBottom: 16,
-                }}
-              >
-                PLACEHOLDER — REPLACE BEFORE LAUNCH
-              </div>
-
-              <h3
-                style={{
-                  fontFamily: "'Space Grotesk', sans-serif",
-                  fontWeight: 600,
-                  fontSize: 22,
-                  color: COLORS.navy,
-                  margin: "0 0 14px",
-                }}
-              >
-                [Onyeoma's Full Name], Founder & Lead Consultant
-              </h3>
-
               <div
                 style={{
                   border: `1.5px dashed ${COLORS.mint}`,
@@ -91,15 +90,14 @@ export default function About() {
                 }}
               >
                 <p style={{ ...PStyle, marginBottom: 12 }}>
-                  <i>Onyeoma</i> is the founder and lead consultant at Onyeoma
-                  Consulting Services. [Provide 2–3 sentences here covering your
-                  professional background, qualifications, and years of
-                  experience in Nigerian tax consulting and business
-                  compliance.]
+                  <i>Onyeoma Chinedu</i> Onyeoma Chinedu is the founder and lead consultant of Onyeoma Consulting Services, and a Senior Consultant at K.E. Onuoha Chartered Accountants with over five years of professional experience in tax and compliance.
+                </p>
+                <p style={{ ...PStyle, marginBottom: 12 }}>
+                  He founded Onyeoma Consulting Services with a clear purpose: to make tax compliance and statutory documentation simple, fast, and stress-free for Nigerian businesses and individuals.
                 </p>
                 <p style={PStyle}>
-                  [Add a closing sentence about yourr approach, mission, or
-                  what clients can expect when working with you.]
+                  We handle every compliance document your business needs. Tax Clearance Certificates, company registrations, government filings, and statutory certificates, so you never have to navigate multiple agencies on your own.
+                  You focus on your business. We handle the compliance.
                 </p>
               </div>
             </div>
