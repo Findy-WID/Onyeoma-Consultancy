@@ -1,15 +1,9 @@
 import { COLORS, Reveal } from "./shared.jsx";
 
-function slugify(title) {
-  return title
-    .toLowerCase()
-    .replace(/&/g, "and")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "");
-}
-
-function ServiceMiniCard({ title, delay = 0 }) {
-  const slug = slugify(title);
+/* ── Card component — used by Company Services only.
+   Receives an explicit { title, image } object so the src maps
+   1-to-1 with the real filenames in public/services/.           ── */
+function ServiceMiniCard({ title, image, delay = 0 }) {
   return (
     <Reveal delay={delay}>
       <div
@@ -25,10 +19,6 @@ function ServiceMiniCard({ title, delay = 0 }) {
         }}
         className="onyx-card-hover onyx-service-card"
       >
-        {/* Logo-mark tile — portrait, plain white background, image kept
-            small and centered like a certification/regulatory body mark.
-            TODO: replace with the real logo/mark for this service, e.g.
-            src="/services/placeholder-tax-consulting.jpg" */}
         <div
           style={{
             width: "100%",
@@ -43,9 +33,14 @@ function ServiceMiniCard({ title, delay = 0 }) {
           }}
         >
           <img
-            src={`/services/${slug}.jpg`}
-            alt={`${title} — placeholder logo mark, replace before launch`}
-            style={{ maxWidth: "60%", maxHeight: "60%", objectFit: "contain", display: "block" }}
+            src={`/services/${image}`}
+            alt={title}
+            style={{
+              maxWidth: "60%",
+              maxHeight: "60%",
+              objectFit: "contain",
+              display: "block",
+            }}
           />
         </div>
         <span
@@ -80,8 +75,8 @@ export function ServiceSubheading({ children }) {
   );
 }
 
-/* ── A labeled grid of service pills, reused by the landing page's
-   Services section and the full /services page ── */
+/* ── Card grid — used by Company Services.
+   items is now an array of { title, image } objects.            ── */
 export function ServiceGroup({ heading, items, marginBottom = 64 }) {
   return (
     <>
@@ -89,13 +84,85 @@ export function ServiceGroup({ heading, items, marginBottom = 64 }) {
         <ServiceSubheading>{heading}</ServiceSubheading>
       </Reveal>
       <div
-        style={{ display: "grid", gridTemplateColumns: "repeat(5, 1fr)", gap: 16, marginBottom }}
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(5, 1fr)",
+          gap: 16,
+          marginBottom,
+        }}
         className="onyx-grid-5"
       >
-        {items.map((title, i) => (
-          <ServiceMiniCard key={`${heading}-${title}-${i}`} title={title} delay={i * 0.03} />
+        {items.map(({ title, image }, i) => (
+          <ServiceMiniCard
+            key={`${heading}-${title}-${i}`}
+            title={title}
+            image={image}
+            delay={i * 0.03}
+          />
         ))}
       </div>
     </>
+  );
+}
+
+/* ── Pill — one item in the list groups ── */
+function ServicePill({ title, delay = 0 }) {
+  return (
+    <Reveal delay={delay}>
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          gap: 10,
+          background: COLORS.white,
+          border: `1px solid ${COLORS.mintSoft}`,
+          borderRadius: 999,
+          padding: "10px 18px",
+          whiteSpace: "nowrap",
+        }}
+      >
+        <span
+          style={{
+            width: 7,
+            height: 7,
+            borderRadius: "50%",
+            background: COLORS.teal,
+            flexShrink: 0,
+          }}
+        />
+        <span
+          style={{
+            fontFamily: "'Inter', sans-serif",
+            fontWeight: 600,
+            fontSize: 13.5,
+            color: COLORS.navy,
+            lineHeight: 1.2,
+          }}
+        >
+          {title}
+        </span>
+      </div>
+    </Reveal>
+  );
+}
+
+/* ── Horizontal pill list — Service Categories & Individual Services.
+   items remains a plain string array for these two sections.       ── */
+export function ServiceListGroup({ heading, items, marginBottom = 64 }) {
+  return (
+    <div style={{ marginBottom }}>
+      <Reveal>
+        <ServiceSubheading>{heading}</ServiceSubheading>
+      </Reveal>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
+        {items.map((title, i) => (
+          <ServicePill
+            key={`${heading}-${title}-${i}`}
+            title={title}
+            delay={i * 0.03}
+          />
+        ))}
+      </div>
+    </div>
   );
 }
