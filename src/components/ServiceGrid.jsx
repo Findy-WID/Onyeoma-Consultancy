@@ -1,8 +1,5 @@
 import { COLORS, Reveal } from "./shared.jsx";
 
-/* ── Card component — used by Company Services only.
-   Receives an explicit { title, image } object so the src maps
-   1-to-1 with the real filenames in public/services/.           ── */
 function ServiceMiniCard({ title, image, delay = 0 }) {
   return (
     <Reveal delay={delay}>
@@ -10,19 +7,20 @@ function ServiceMiniCard({ title, image, delay = 0 }) {
         style={{
           display: "flex",
           flexDirection: "column",
-          gap: 12,
+          gap: 10,
           background: COLORS.white,
           borderRadius: 14,
-          padding: 16,
+          padding: "12px 12px 14px",
           border: `1px solid ${COLORS.mintSoft}`,
           height: "100%",
         }}
         className="onyx-card-hover onyx-service-card"
       >
+        {/* Square image container — fills the card width, no wasted height */}
         <div
           style={{
             width: "100%",
-            aspectRatio: "3 / 4",
+            aspectRatio: "1 / 1",
             borderRadius: 10,
             background: COLORS.white,
             border: `1px solid ${COLORS.mintSoft}`,
@@ -36,20 +34,22 @@ function ServiceMiniCard({ title, image, delay = 0 }) {
             src={`/services/${image}`}
             alt={title}
             style={{
-              maxWidth: "60%",
-              maxHeight: "60%",
+              width: "85%",
+              height: "85%",
               objectFit: "contain",
               display: "block",
             }}
           />
         </div>
+
         <span
           style={{
             fontFamily: "'Inter', sans-serif",
             fontWeight: 600,
-            fontSize: 13.5,
+            fontSize: 13,
             color: COLORS.navy,
             lineHeight: 1.35,
+            textAlign: "center",
           }}
         >
           {title}
@@ -75,8 +75,7 @@ export function ServiceSubheading({ children }) {
   );
 }
 
-/* ── Card grid — used by Company Services.
-   items is now an array of { title, image } objects.            ── */
+/* ── Card grid — used by Home "Company Categories" and Services "Company Services" ── */
 export function ServiceGroup({ heading, items, marginBottom = 64 }) {
   return (
     <>
@@ -105,7 +104,7 @@ export function ServiceGroup({ heading, items, marginBottom = 64 }) {
   );
 }
 
-/* ── Pill — one item in the list groups ── */
+/* ── Pill ── */
 function ServicePill({ title, delay = 0 }) {
   return (
     <Reveal delay={delay}>
@@ -146,8 +145,7 @@ function ServicePill({ title, delay = 0 }) {
   );
 }
 
-/* ── Horizontal pill list — Service Categories & Individual Services.
-   items remains a plain string array for these two sections.       ── */
+/* ── Horizontal pill list — Service Categories & Individual Services ── */
 export function ServiceListGroup({ heading, items, marginBottom = 64 }) {
   return (
     <div style={{ marginBottom }}>

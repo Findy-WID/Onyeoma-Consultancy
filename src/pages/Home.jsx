@@ -643,7 +643,7 @@ function Services() {
           </div>
         </Reveal>
 
-        <ServiceGroup heading="Service Categories" items={CATEGORY_SERVICES} marginBottom={0} />
+        <ServiceGroup heading="Company Categories" items={CATEGORY_SERVICES} marginBottom={0} />
 
         <Reveal delay={0.2}>
           <div style={{ textAlign: "center", marginTop: 40 }}>
