@@ -663,7 +663,7 @@ const STEPS = [
   { n: "02", title: "Document Review", desc: "We check everything required so nothing causes delay later." },
   { n: "03", title: "Processing", desc: "We prepare and file with the relevant authority on your behalf." },
   { n: "04", title: "Submission", desc: "Your application is submitted and tracked until it moves." },
-  { n: "05", title: "Certificate Delivery", desc: "You receive your certificate or registration — done." },
+  { n: "05", title: "Certificate Delivery", desc: "You receive your certificate or registration - done." },
 ];
 
 function Process() {
@@ -738,7 +738,7 @@ function Process() {
 
 /* ── Testimonials ── */
 const TESTIMONIALS = [
-  { name: "Adaeze N.", role: "Founder, Retail Business", quote: "I'd put off registering my business for a year. Onyeoma handled everything — I had my certificate in two weeks." },
+  { name: "Adaeze N.", role: "Founder, Retail Business", quote: "I'd put off registering my business for a year. Onyeoma handled everything - I had my certificate in two weeks." },
   { name: "Tunde A.", role: "Managing Director, Logistics Co.", quote: "Our annual returns used to be a scramble every year. Now it's just handled, quietly, on time." },
   { name: "Funmilayo O.", role: "Independent Consultant", quote: "Clear answers, no jargon, no chasing. Exactly what I needed for my personal tax compliance." },
 ];
@@ -880,7 +880,7 @@ function FinalCTA() {
             Ready to become compliant?
           </h2>
           <p style={{ fontFamily: "'Inter', sans-serif", fontSize: 16.5, color: "rgba(255,255,255,0.75)", margin: "16px 0 36px" }}>
-            Let's simplify your tax journey — book a free consultation and
+            Let's simplify your tax journey - book a free consultation and
             we'll map exactly what your business or personal situation needs.
           </p>
           <a
